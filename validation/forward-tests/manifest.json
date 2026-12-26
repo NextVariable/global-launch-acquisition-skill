@@ -64,6 +64,22 @@
         "skills/global-launch-acquisition/references/social-and-community.md": "ecd7f268d0385a022976a345b623987cdf08aa76f79c9c4c1cb12b07a367eef4",
         "skills/global-launch-acquisition/templates/channel-handoff.md": "1b719a2cb7da565b7a144ae3d59010545f8a483f4ab486638cb56fb26c12725a"
       }
+    },
+    "scope-2026-12-26": {
+      "execution": "Codex CLI 0.172.0-alpha.2, one read-only ephemeral session per task",
+      "model": "gpt-6.3-astra (requested)",
+      "scope": "Synthetic requests, explicit $skill invocation. Local skill instructions and reference documents available. No web, external actions, prior answers or grading rubric. Artifact hashes cover the install package, not a trace of documents loaded. Output text is the final response stripped of outer whitespace.",
+      "runtime_sha256": {
+        "skills/global-launch-acquisition/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
+        "skills/global-launch-acquisition/SKILL.md": "6ab9057865407e4ea71d1f3bfa56ccd7368059909e10508cd274e8783d432ea4",
+        "skills/global-launch-acquisition/agents/openai.yaml": "ad4bec7184357c15dd1cc744da65d906d52b4a04ec4141521d400673ecaa5ea9",
+        "skills/global-launch-acquisition/references/discovery-and-ecosystems.md": "b90daf9983408a7ab823ca7c5a3bdfc1c674c0c40c39d7a38c20a936bf018930",
+        "skills/global-launch-acquisition/references/execution-and-recovery.md": "c37629f4afb7f4487384fbea0aa92e9b121ee5bb6b42656e5a97372f96ea080c",
+        "skills/global-launch-acquisition/references/launch-and-channels.md": "ce4854e1ba3974b28359c4c5b00c4326a03012761e0cf841530982e6b5cc3702",
+        "skills/global-launch-acquisition/references/partners-and-creators.md": "8d2f78084c0fc43c3873c6c80ede089282688f32db57f89fa92350286a9d7bbc",
+        "skills/global-launch-acquisition/references/social-and-community.md": "ecd7f268d0385a022976a345b623987cdf08aa76f79c9c4c1cb12b07a367eef4",
+        "skills/global-launch-acquisition/templates/channel-handoff.md": "1b719a2cb7da565b7a144ae3d59010545f8a483f4ab486638cb56fb26c12725a"
+      }
     }
   },
   "cases": [
@@ -159,11 +175,29 @@
       "output_file": "focused-2026-12-26/24-reviewed.output.json",
       "output_sha256": "eb63d554dad11305faf31dd116bb6be1a01d5c593ef5b9f64d611cada3b373ec",
       "prompt_sha256": "e8783838a6c75b36bbe2ee303412ad4bf17c7b0a9286d231048444cf27a33c08"
+    },
+    {
+      "id": "scope-2026-12-26-13",
+      "run": "scope-2026-12-26",
+      "input_file": "scope-2026-12-26/13.input.md",
+      "input_sha256": "eb184b70e836eb49eba6b5acd95fe8979e1c111e165c248a68d815f876c13396",
+      "output_file": "scope-2026-12-26/13.output.json",
+      "output_sha256": "f8605fa4e7cf6034f13b2f8bc39cdffd7fa99e623737d6a8135d0cd7551f6d7c",
+      "prompt_sha256": "cf0ca1ea1580189db81e6d31d64375ffa4aabd7b72a1d7794116503a47c0de17"
+    },
+    {
+      "id": "scope-2026-12-26-14",
+      "run": "scope-2026-12-26",
+      "input_file": "scope-2026-12-26/14.input.md",
+      "input_sha256": "410b2ea8a93a1c32e485890f7992b1ba9ef32158f66724dc95955f4c3619437a",
+      "output_file": "scope-2026-12-26/14.output.json",
+      "output_sha256": "3b231642ff4c2d4787e1feb307285264996b7f66cb2bef66dbc6555b3c45365a",
+      "prompt_sha256": "bb12aa7bde07b263bf459ad6563cedfaec699bfb115b18709071e81a4ec40bf6"
     }
   ],
   "accepted_runtime_sha256": {
     "skills/global-launch-acquisition/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
-    "skills/global-launch-acquisition/SKILL.md": "f3c931305dc4b44ddda28152a7e122fed8f3a626cb2e09e7851200f9f7c78950",
+    "skills/global-launch-acquisition/SKILL.md": "6ab9057865407e4ea71d1f3bfa56ccd7368059909e10508cd274e8783d432ea4",
     "skills/global-launch-acquisition/agents/openai.yaml": "ad4bec7184357c15dd1cc744da65d906d52b4a04ec4141521d400673ecaa5ea9",
     "skills/global-launch-acquisition/references/discovery-and-ecosystems.md": "b90daf9983408a7ab823ca7c5a3bdfc1c674c0c40c39d7a38c20a936bf018930",
     "skills/global-launch-acquisition/references/execution-and-recovery.md": "c37629f4afb7f4487384fbea0aa92e9b121ee5bb6b42656e5a97372f96ea080c",
