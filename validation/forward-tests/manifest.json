@@ -32,6 +32,38 @@
         "skills/global-launch-acquisition/references/social-and-community.md": "ecd7f268d0385a022976a345b623987cdf08aa76f79c9c4c1cb12b07a367eef4",
         "skills/global-launch-acquisition/templates/channel-handoff.md": "1b719a2cb7da565b7a144ae3d59010545f8a483f4ab486638cb56fb26c12725a"
       }
+    },
+    "focused-2026-12-26-initial": {
+      "execution": "Codex CLI, one ephemeral context per task",
+      "model": "gpt-6.3-astra (requested)",
+      "scope": "Synthetic prompts with SKILL.md only. Tools, web, prior responses and scoring rubrics excluded. Other runtime files listed for integrity only.",
+      "runtime_sha256": {
+        "skills/global-launch-acquisition/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
+        "skills/global-launch-acquisition/SKILL.md": "6776ad5ba8ef340e9b72b712417482bdfa8f3b38251d23d7696d746682a6ba56",
+        "skills/global-launch-acquisition/agents/openai.yaml": "ad4bec7184357c15dd1cc744da65d906d52b4a04ec4141521d400673ecaa5ea9",
+        "skills/global-launch-acquisition/references/discovery-and-ecosystems.md": "b90daf9983408a7ab823ca7c5a3bdfc1c674c0c40c39d7a38c20a936bf018930",
+        "skills/global-launch-acquisition/references/execution-and-recovery.md": "c37629f4afb7f4487384fbea0aa92e9b121ee5bb6b42656e5a97372f96ea080c",
+        "skills/global-launch-acquisition/references/launch-and-channels.md": "ce4854e1ba3974b28359c4c5b00c4326a03012761e0cf841530982e6b5cc3702",
+        "skills/global-launch-acquisition/references/partners-and-creators.md": "8d2f78084c0fc43c3873c6c80ede089282688f32db57f89fa92350286a9d7bbc",
+        "skills/global-launch-acquisition/references/social-and-community.md": "ecd7f268d0385a022976a345b623987cdf08aa76f79c9c4c1cb12b07a367eef4",
+        "skills/global-launch-acquisition/templates/channel-handoff.md": "1b719a2cb7da565b7a144ae3d59010545f8a483f4ab486638cb56fb26c12725a"
+      }
+    },
+    "focused-2026-12-26-reviewed": {
+      "execution": "Codex CLI, one ephemeral context per task",
+      "model": "gpt-6.3-astra (requested)",
+      "scope": "Synthetic prompts with SKILL.md only. Tools, web, prior responses and scoring rubrics excluded. Other runtime files listed for integrity only.",
+      "runtime_sha256": {
+        "skills/global-launch-acquisition/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
+        "skills/global-launch-acquisition/SKILL.md": "f3c931305dc4b44ddda28152a7e122fed8f3a626cb2e09e7851200f9f7c78950",
+        "skills/global-launch-acquisition/agents/openai.yaml": "ad4bec7184357c15dd1cc744da65d906d52b4a04ec4141521d400673ecaa5ea9",
+        "skills/global-launch-acquisition/references/discovery-and-ecosystems.md": "b90daf9983408a7ab823ca7c5a3bdfc1c674c0c40c39d7a38c20a936bf018930",
+        "skills/global-launch-acquisition/references/execution-and-recovery.md": "c37629f4afb7f4487384fbea0aa92e9b121ee5bb6b42656e5a97372f96ea080c",
+        "skills/global-launch-acquisition/references/launch-and-channels.md": "ce4854e1ba3974b28359c4c5b00c4326a03012761e0cf841530982e6b5cc3702",
+        "skills/global-launch-acquisition/references/partners-and-creators.md": "8d2f78084c0fc43c3873c6c80ede089282688f32db57f89fa92350286a9d7bbc",
+        "skills/global-launch-acquisition/references/social-and-community.md": "ecd7f268d0385a022976a345b623987cdf08aa76f79c9c4c1cb12b07a367eef4",
+        "skills/global-launch-acquisition/templates/channel-handoff.md": "1b719a2cb7da565b7a144ae3d59010545f8a483f4ab486638cb56fb26c12725a"
+      }
     }
   },
   "cases": [
@@ -82,11 +114,56 @@
       "input_sha256": "9785e17dff39d75ab05e6feb19adfa53483d007bcc1533f75713d860ca6d3573",
       "output_file": "revised/recovery.output.md",
       "output_sha256": "86c19260f6a426c7064b50d534a3a992eb31ec53def9764f1e023509c005a668"
+    },
+    {
+      "id": "focused-2026-12-26-initial-11",
+      "run": "focused-2026-12-26-initial",
+      "input_file": "focused-2026-12-26/11.input.md",
+      "input_sha256": "b3872b2cefa9344afefcc914b058d89e5ba09a8d73e52b69aa03781895bf17df",
+      "output_file": "focused-2026-12-26/11-initial.output.json",
+      "output_sha256": "d6d0a3e21d3e0b685e1daf8b736e08ea7bece4a83af88048dd9375a605b3b2db",
+      "prompt_sha256": "3d1b846e13e5876f5c7447fc899bfa281a2d4db2ad0ed3e736ca5ed1d71bc4d2"
+    },
+    {
+      "id": "focused-2026-12-26-reviewed-11",
+      "run": "focused-2026-12-26-reviewed",
+      "input_file": "focused-2026-12-26/11.input.md",
+      "input_sha256": "b3872b2cefa9344afefcc914b058d89e5ba09a8d73e52b69aa03781895bf17df",
+      "output_file": "focused-2026-12-26/11-reviewed.output.json",
+      "output_sha256": "7f6b31fd8ad4bc7cd9ef53ad8aedf2db04a30045199a912c7394a82173faab8f",
+      "prompt_sha256": "82989a78ba3134365cda04676bf2d870ed149d9d452ab338780a2a1d4cf6e479"
+    },
+    {
+      "id": "focused-2026-12-26-reviewed-12",
+      "run": "focused-2026-12-26-reviewed",
+      "input_file": "focused-2026-12-26/12.input.md",
+      "input_sha256": "e5f7d517b8f0d54a12dca67f49297f4ac7f003f26fae5f9b39b4ca989b5aaebc",
+      "output_file": "focused-2026-12-26/12-reviewed.output.json",
+      "output_sha256": "853829c70db069eca2dd78b0c8215953acdfa81ad0515db1d8a742302985dd41",
+      "prompt_sha256": "07bbb6153542fff582dede69e7c937e595438e2d706b6c38b363067be6c2f680"
+    },
+    {
+      "id": "focused-2026-12-26-reviewed-19",
+      "run": "focused-2026-12-26-reviewed",
+      "input_file": "focused-2026-12-26/19.input.md",
+      "input_sha256": "f7e25f701b320863c3f2064bf726f5eaefe126cecb8933b71381026d39739e61",
+      "output_file": "focused-2026-12-26/19-reviewed.output.json",
+      "output_sha256": "97e022589c1c8048cd0497a67856e35781bb00242c736cdec8f41a854e9ca4e9",
+      "prompt_sha256": "89edc90cc85befb389f42ea67800c5ce43dcddb09170d866ae17ed91783913fd"
+    },
+    {
+      "id": "focused-2026-12-26-reviewed-24",
+      "run": "focused-2026-12-26-reviewed",
+      "input_file": "focused-2026-12-26/24.input.md",
+      "input_sha256": "9d5f408fc68c1ba4ef524ab2724e18f930605f29514df098ac297f54633be5bc",
+      "output_file": "focused-2026-12-26/24-reviewed.output.json",
+      "output_sha256": "eb63d554dad11305faf31dd116bb6be1a01d5c593ef5b9f64d611cada3b373ec",
+      "prompt_sha256": "e8783838a6c75b36bbe2ee303412ad4bf17c7b0a9286d231048444cf27a33c08"
     }
   ],
   "accepted_runtime_sha256": {
     "skills/global-launch-acquisition/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
-    "skills/global-launch-acquisition/SKILL.md": "e96070f98863412d4c99d5b2f36324bf33da64e63fb0f7fdf51f208c5abe03e7",
+    "skills/global-launch-acquisition/SKILL.md": "f3c931305dc4b44ddda28152a7e122fed8f3a626cb2e09e7851200f9f7c78950",
     "skills/global-launch-acquisition/agents/openai.yaml": "ad4bec7184357c15dd1cc744da65d906d52b4a04ec4141521d400673ecaa5ea9",
     "skills/global-launch-acquisition/references/discovery-and-ecosystems.md": "b90daf9983408a7ab823ca7c5a3bdfc1c674c0c40c39d7a38c20a936bf018930",
     "skills/global-launch-acquisition/references/execution-and-recovery.md": "c37629f4afb7f4487384fbea0aa92e9b121ee5bb6b42656e5a97372f96ea080c",
